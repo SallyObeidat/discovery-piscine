@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="article-card">
+
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date"></span>
+            </div>
+
+            <div class="article-body">
+                        <p>**Title:** *Fortifying the Digital Backbone: Why Network Security Is No Longer Optional for Modern Enterprises*</p>
+        <br>
+        <p>**Introduction:**</p>
+        <p>In today’s hyper‑connected enterprise landscape, a single vulnerable node can cascade into a full‑blown breach that stalls operations, erodes customer trust, and drains the bottom line. Cybercriminals are weaponizing ever‑more sophisticated attack vectors—ransomware, supply‑chain exploits, and AI‑driven phishing—to infiltrate the very arteries that keep businesses alive. As the stakes rise, organizations must transition from reactive defenses to a proactive, zero‑trust architecture that safeguards data, devices, and users across every layer of the network.</p>
+            </div>
+
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const dateEl = document.getElementById("article-date");
+        if (dateEl) {
+            const now = new Date();
+            dateEl.textContent = now.toLocaleDateString("en-GB", {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            });
+        }
+    </script>
+
+</body>
+</html>

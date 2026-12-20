@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>**Title:** When Connectivity Becomes a Liability: Why Network Security Can No Longer Be an After‑Thought</p>
+            <br>
+            <p>**Introduction**</p>
+            <p>Every modern enterprise runs on a digital nervous system that stitches together offices, cloud services, IoT devices, and remote workstations. As that nervous system grows more intricate, a single breach can cripple operations, expose customer data, and erode brand trust in a matter of minutes.</p>
+            <br>
+            <p>**Body**</p>
+            <p>The surge in hybrid work models and the rapid adoption of SaaS platforms have expanded the attack surface far beyond the traditional perimeter. Firewalls and VPNs that once guarded a static network now sit behind a maze of micro‑services, containers, and edge devices, each with its own set of vulnerabilities. According to the 2024 Verizon Data Breach Investigations Report, 62 % of incidents this year involved compromised credentials on cloud‑based services—an alarming rise from 48 % just two years ago.</p>
+            <br>
+            <p>In response, leading firms are shifting from a “castle‑and‑moat” mindset to a “zero‑trust” architecture that assumes every user, device, and application is potentially hostile until proven otherwise. This approach layers continuous authentication, granular least‑privilege access, and real‑time anomaly detection across the entire network stack. Vendors are also accelerating the rollout of Secure Access Service Edge (SASE) solutions, which converge networking and security functions into a single, cloud‑native framework that scales with the organization’s reach.</p>
+            <br>
+            <p>Yet technology alone won’t close the gap. Recent ransomware attacks on mid‑size manufacturers highlighted a common blind spot: insufficient employee training and lax patch‑management processes. Even the most sophisticated encryption and intrusion‑prevention tools falter when a user clicks a malicious link or when an unpatched third‑party library harbors a known exploit. Experts now stress the need for an integrated security‑by‑design culture, where developers, IT ops, and business leaders collaborate from the earliest stages of network design.</p>
+            <br>
+            <p>**Closing Quote**</p>
+            <p>“Network security isn’t a project you finish; it’s a continuous discipline that must evolve with every new connection you add,” says **Laura Chen**, Chief Information Security Officer at Orion Technologies, who oversaw the company’s recent migration to a zero‑trust model. “If we treat security as a feature rather than an afterthought, we give our business the resilience it needs to thrive in an increasingly hostile digital landscape.”</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>**Title:** *“Network Security: Because Apparently ‘Just Hope It Works’ Isn’t a Viable Strategy”*</p>
+            <br>
+            <p>**Introduction**</p>
+            <p>Modern businesses now cling to computer networks with the same fervor once reserved for coffee. In an age where “connected” is a buzzword and not a description of a tangled set of cords, the obvious conclusion is that keeping those networks safe has become, shockingly, a priority.</p>
+            <br>
+            <p>**Body**</p>
+            <p>Companies have discovered that their daily operations—everything from sending emails to ordering office supplies—rely on the invisible highways of data that they once assumed would simply “stay put.” As the number of devices on these networks multiplies, so does the collective belief that a firewall is a decorative wall‑paper option rather than a critical line of defense.</p>
+            <br>
+            <p>Meanwhile, cyber‑criminals have taken note of this optimism, launching attacks, data breaches, and exploiting vulnerabilities with the same enthusiasm a child shows for a new video game. The resulting problems for businesses range from mildly inconvenient password resets to the kind of headline‑making catastrophes that make boardrooms look like disaster movie sets.</p>
+            <br>
+            <p>In response, organizations are now being urged—by people who have spent their entire careers studying the very threats they once ignored—to adopt “strong network security practices.” These practices, apparently, involve more than just hoping the IT department remembers to change the default password on the coffee machine’s Wi‑Fi.</p>
+            <br>
+            <p>**Closing Quote**</p>
+            <p>“Honestly, we thought a blinking ‘Secure’ icon was enough,” said Jane Doe, Chief Security Officer, with the resigned optimism of someone who has just been handed a checklist longer than the company’s annual report.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
