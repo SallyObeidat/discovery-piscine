@@ -1,0 +1,247 @@
+/* =========================
+   GENERAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #263248;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    background: linear-gradient(135deg, #172554, #3730a3);
+    color: white;
+    padding: 75px 0;
+    text-align: center;
+}
+
+.eyebrow {
+    color: #818cf8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.hero .eyebrow {
+    color: #c7d2fe;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.tagline {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: #e0e7ff;
+    font-size: 16px;
+}
+
+.badge {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-size: 13px;
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+.section {
+    padding: 55px 0 15px;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 27px;
+    color: #172554;
+    margin-bottom: 5px;
+}
+
+.section-heading > p:last-child {
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+/* =========================
+   SKILLS COLLECTION
+========================= */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.skill-card {
+    background-color: white;
+    padding: 23px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.skill-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(30, 41, 59, 0.08);
+}
+
+.skill-card h3 {
+    color: #3730a3;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.skill-card p {
+    color: #64748b;
+    font-size: 13px;
+}
+
+
+/* =========================
+   TOOL CARDS
+========================= */
+
+.tool-card {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(30, 41, 59, 0.04);
+}
+
+.tool-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.tool-number {
+    background-color: #e0e7ff;
+    color: #3730a3;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 12px 17px;
+    border-radius: 10px;
+}
+
+.tool-header h3 {
+    color: #172554;
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.tool-header p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+/* =========================
+   TOOL OUTPUT
+========================= */
+
+.tool-output {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 22px;
+    overflow-wrap: break-word;
+}
+
+.tool-output h4 {
+    color: #3730a3;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.tool-output pre {
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #334155;
+}
+
+.placeholder {
+    color: #94a3b8;
+    font-size: 14px;
+    font-style: italic;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    margin-top: 60px;
+    padding: 25px;
+    text-align: center;
+    background-color: #172554;
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tool-card {
+        padding: 18px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tool-header {
+        flex-direction: column;
+    }
+
+}
